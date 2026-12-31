@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_mrz_scanner/flutter_mrz_scanner.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CameraPage extends StatefulWidget {
   @override
